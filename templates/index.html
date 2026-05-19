@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSense AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="main-card">
+
+            <section class="hero-section">
+                <div class="hero-text">
+                    <span class="badge">ML Powered E-Commerce Analytics</span>
+                    <h1>ShopSense AI</h1>
+                    <p>
+                        Predict whether an online customer session is likely to generate revenue
+                        using behavioral and session-based shopping data.
+                    </p>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-box">
+                            <h3>Top 10 Features</h3>
+                            <p>Optimized Random Forest model</p>
+                        </div>
+                        <div class="highlight-box">
+                            <h3>Fast Prediction</h3>
+                            <p>Instant purchase intention result</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="{{ url_for('static', filename='shopping-image.avif') }}" alt="Shopping Analytics Dashboard">
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Customer Session Inputs</h2>
+                    <p>Enter session values to estimate purchase intention.</p>
+                </div>
+
+                <form method="POST" class="form-grid">
+                    <div class="form-group">
+                        <label>Page Values</label>
+                        <input type="number" step="any" name="pagevalues" value="{{ form_data.pagevalues }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Exit Rates</label>
+                        <input type="number" step="any" name="exitrates" value="{{ form_data.exitrates }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Related Duration</label>
+                        <input type="number" step="any" name="productrelated_duration" value="{{ form_data.productrelated_duration }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Related</label>
+                        <input type="number" step="any" name="productrelated" value="{{ form_data.productrelated }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Bounce Rates</label>
+                        <input type="number" step="any" name="bouncerates" value="{{ form_data.bouncerates }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Administrative Duration</label>
+                        <input type="number" step="any" name="administrative_duration" value="{{ form_data.administrative_duration }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Administrative</label>
+                        <input type="number" step="any" name="administrative" value="{{ form_data.administrative }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Month November</label>
+                        <select name="month_Nov" required>
+                            <option value="0" {% if form_data.month_Nov == "0" %}selected{% endif %}>No</option>
+                            <option value="1" {% if form_data.month_Nov == "1" %}selected{% endif %}>Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Traffic Type</label>
+                        <input type="number" step="any" name="traffictype" value="{{ form_data.traffictype }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Informational Duration</label>
+                        <input type="number" step="any" name="informational_duration" value="{{ form_data.informational_duration }}" required>
+                    </div>
+
+                    <div class="full-width">
+                        <button type="submit">Predict Purchase Intention</button>
+                    </div>
+                </form>
+
+                {% if prediction %}
+                <div class="result-box">
+                    <div class="result-icon">📈</div>
+                    <div>
+                        <h3>Prediction Result</h3>
+                        <p>{{ prediction }}</p>
+                    </div>
+                </div>
+                {% endif %}
+            </section>
+
+            <footer class="footer">
+                <p>Developed by Aryan Gupta • B.Tech Project • Online Shopper Purchase Intention Prediction</p>
+            </footer>
+
+        </div>
+    </div>
+</body>
+</html> 
