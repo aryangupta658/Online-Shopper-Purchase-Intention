@@ -15,6 +15,8 @@
 
 This project helps understand how user behavior on an online shopping website can be used to predict purchase intention. The system takes selected important input features from a user session and gives an instant prediction through a clean and professional web dashboard.
 
+The model is trained using selected important features from an online shopper purchase intention dataset and integrated into a Flask web application for real-time prediction.
+
 ---
 
 ## 🌐 Live Demo
@@ -34,6 +36,7 @@ This project helps understand how user behavior on an online shopping website ca
 ✅ Shows purchase and non-purchase results clearly  
 ✅ User-friendly dashboard layout  
 ✅ Model integrated using Pickle  
+✅ Top feature file integrated using Pickle  
 ✅ Deployed successfully on Vercel  
 ✅ Complete GitHub project structure
 
@@ -43,7 +46,9 @@ This project helps understand how user behavior on an online shopping website ca
 
 This project uses a trained machine learning classification model to predict whether an online shopper is likely to complete a purchase.
 
-The model was trained using important features selected from an online shopping behavior dataset. These features represent user activity, browsing behavior, website interaction, and traffic-related information.
+The model was trained using important features selected from an online shopping behavior dataset. These features represent user activity, browsing behavior, website interaction, session behavior, and traffic-related information.
+
+The trained model is saved as a `.pkl` file and loaded inside the Flask application for prediction.
 
 ---
 
@@ -95,7 +100,7 @@ The system predicts one of the following results:
 ## 📁 Project Structure
 
 ```bash
-online-shopper-purchase-intention/
+Online-Shopper-Purchase-Intention/
 │
 ├── screenshots/
 │   ├── home-page.png.png
@@ -126,19 +131,19 @@ online-shopper-purchase-intention/
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/home-page.png.png)
+![Home Page](./screenshots/home-page.png.png)
 
 ---
 
 ### ✅ Purchase Prediction Result
 
-![Purchase Prediction](screenshots/purchase-result.png.png)
+![Purchase Prediction](./screenshots/purchase-result.png.png)
 
 ---
 
 ### ❌ Non-Purchase Prediction Result
 
-![Non Purchase Prediction](screenshots/non-purchase-result.png.png)
+![Non Purchase Prediction](./screenshots/non-purchase-result.png.png)
 
 ---
 
@@ -149,13 +154,13 @@ Follow these steps to run the project locally.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/aryanheree/online-shopper-purchase-intention.git
+git clone https://github.com/aryangupta658/Online-Shopper-Purchase-Intention.git
 ```
 
 ### 2️⃣ Move into the Project Folder
 
 ```bash
-cd online-shopper-purchase-intention
+cd Online-Shopper-Purchase-Intention
 ```
 
 ### 3️⃣ Create a Virtual Environment
@@ -264,21 +269,33 @@ The model will predict whether the shopper is likely or not likely to make a pur
 
 ---
 
+## 📊 Dataset
+
+This project is based on an online shopper purchase intention dataset.
+
+The dataset contains user browsing behavior and session-level information from an e-commerce website. The target variable represents whether the user completed a purchase or not.
+
+The project uses selected important features from the dataset to make the prediction system simple, fast, and practical for dashboard use.
+
+---
+
 ## 📊 Project Workflow
 
 ```bash
 1. Load online shopper purchase dataset
-2. Perform data preprocessing
+2. Perform exploratory data analysis
 3. Handle numerical and categorical features
-4. Train machine learning models
-5. Select top 10 important features
-6. Save trained model using Pickle
-7. Save selected features using Pickle
-8. Build Flask web application
-9. Connect model with frontend form
-10. Test prediction results
-11. Deploy project on Vercel
-12. Push complete project to GitHub
+4. Preprocess the dataset
+5. Train machine learning classification models
+6. Select top 10 important features
+7. Save trained model using Pickle
+8. Save selected features using Pickle
+9. Build Flask web application
+10. Create HTML and CSS dashboard
+11. Connect trained model with frontend form
+12. Test prediction results locally
+13. Deploy project on Vercel
+14. Push complete project to GitHub
 ```
 
 ---
@@ -292,7 +309,8 @@ The model will predict whether the shopper is likely or not likely to make a pur
 🚀 Add admin dashboard for analytics  
 🚀 Improve UI with e-commerce themed visuals  
 🚀 Add customer segmentation feature  
-🚀 Add downloadable prediction report
+🚀 Add downloadable prediction report  
+🚀 Add API endpoint for external integration
 
 ---
 
@@ -300,7 +318,7 @@ The model will predict whether the shopper is likely or not likely to make a pur
 
 This project is created for **educational and learning purposes only**.
 
-The prediction result is based on machine learning patterns from data and should not be considered a guaranteed business decision.
+The prediction result is based on machine learning patterns from data and should not be considered a guaranteed business decision. Real business decisions should include additional analysis, domain knowledge, and updated customer behavior data.
 
 ---
 
@@ -308,7 +326,7 @@ The prediction result is based on machine learning patterns from data and should
 
 **Aryan Gupta**
 
-GitHub: [aryanheree](https://github.com/aryanheree)
+GitHub: [aryangupta658](https://github.com/aryangupta658)
 
 ---
 
@@ -321,7 +339,8 @@ GitHub: [aryanheree](https://github.com/aryanheree)
 ✅ Model Integrated Successfully  
 ✅ Screenshots Added  
 ✅ GitHub Repository Created  
-✅ Successfully Deployed on Vercel
+✅ Successfully Deployed on Vercel  
+✅ Ready for Portfolio
 
 ---
 
